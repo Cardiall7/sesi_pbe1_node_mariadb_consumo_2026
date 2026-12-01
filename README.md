@@ -30,42 +30,42 @@ Os testes foram realizados utilizando o Insomnia, verificando as operações de 
 
 **Listar usuários**
 
-![Listar usuários](./backend_energia/docs/listar_usuarios.png)
+![Listar usuários](./listar_usuarios.png)
 
 **Cadastrar usuário**
 
-![Cadastrar usuários](./backend_energia/docs/cadastrar_usuarios.png)
+![Cadastrar usuários](./cadastrar_usuarios.png)
 
 **Alterar usuário**
 
-![Alterar usuários](./backend_energia/docs/alterar_usuarios.png)
+![Alterar usuários](./alterar_usuarios.png)
 
 **Login**
 
-![Login](./backend_energia/docs/login.png)
+![Login](./login.png)
 
 **Excluir usuário**
 
-![Excluir usuários](./backend_energia/docs/excluir_usuarios.png)
+![Excluir usuários](./excluir_usuarios.png)
 
 ### Consumo de Energia
 
 **Listar consumos**
 
-![Listar consumos](./backend_energia/docs/listar_consumo.png)
+![Listar consumos](./listar_consumo.png)
 
 **Cadastrar consumo**
 
-![Cadastrar consumos](./backend_energia/docs/cadastrar_consumo.png)
+![Cadastrar consumos](./cadastrar_consumo.png)
 
 **Alterar consumo**
 
-![Alterar consumos](./backend_energia/docs/alterar_consumo.png)
+![Alterar consumos](./alterar_consumo.png)
 
 **Excluir consumo**
 
-![Excluir consumos](./backend_energia/docs/excluir_consumo.png)
+![Excluir consumos](./excluir_consumo.png)
 
 ### Resumo da Média de Consumo
 
-![Resumo do consumo](./backend_energia/docs/resumo.png)
+![Resumo do consumo](./resumo.png)
