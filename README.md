@@ -8,7 +8,7 @@ O sistema permite cadastrar usuários, realizar login, registrar consumos de ene
 
 ## MER DER Conceitual
 
-![Diagrama de Classes](./backend_energia/docs/der_energia.png)
+![Diagrama de Classes](./der_energia.png)
 
 ## Tecnologias Utilizadas
 
